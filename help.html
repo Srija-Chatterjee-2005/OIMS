@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help & Support</title>
+    <link rel="stylesheet" href="styles.css">  <!-- Your main theme -->
+    <link rel="stylesheet" href="help.css">    <!-- Help page styling -->
+</head>
+
+<body>
+
+<!-- SIDEBAR (same as dashboard/policies) -->
+<div class="sidebar">
+
+    <div class="brand">
+        <div class="mini">IE</div>
+        <h2>InsurEdge<br><span class="small">Your Digital Insurance Hub</span></h2>
+    </div>
+
+    <div class="nav">
+        <button onclick="window.location.href='policies.html'">📜 Policies</button>
+      <button onclick="window.location.href='dashboard.html'">📊 Dashboard</button>
+      <button onclick="window.location.href='profile.html'">👤 My Profile</button>
+      <button onclick="window.location.href='policy_management.html'">🏦 Policy Management</button>
+      <button onclick="window.location.href='claims.html'">📂Claim Management</button>
+      <button onclick="window.location.href='support.html'">🎫 Ticket-Based Customer Support</button>
+      <button onclick="window.location.href='payments.html'">💳 Payments</button>
+      <button onclick="window.location.href='settings.html'">⚙️ Settings</button>
+      <button class="active">❓ Help</button>
+      <button onclick="window.location.href='faqs.html'">📘 FAQs</button>
+      <button onclick="window.location.href='notifications.html'">🔔 Notifications</button>
+    </div>
+
+    <button class="logout" onclick="location.href='index.html'">Logout</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<main>
+
+    <h1>Help & Support</h1>
+    <p class="small">Find answers and step-by-step guidance for using InsurEdge.</p>
+
+    <!-- SEARCH BAR -->
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search help topics...">
+    </div>
+
+    <!-- FAQ CONTAINER -->
+    <section class="faq-container">
+
+        <div class="faq-item">
+            <button class="faq-question">How to register?</button>
+            <div class="faq-answer">
+                <ol>
+                    <li>Open the Signup page.</li>
+                    <li>Enter your personal details.</li>
+                    <li>Create a password.</li>
+                    <li>Verify with OTP.</li>
+                    <li>Click “Create Account”.</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">How to log in?</button>
+            <div class="faq-answer">
+                <ol>
+                    <li>Enter your registered email/phone.</li>
+                    <li>Enter your password.</li>
+                    <li>Click Login.</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">How to buy a policy?</button>
+            <div class="faq-answer">
+                <ol>
+                    <li>Go to Buy Policy.</li>
+                    <li>Select policy type.</li>
+                    <li>View details and coverage.</li>
+                    <li>Click Proceed.</li>
+                    <li>Make payment.</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">How to renew a policy?</button>
+            <div class="faq-answer">
+                <ol>
+                    <li>Go to My Policies.</li>
+                    <li>Select the policy.</li>
+                    <li>Click Renew Now.</li>
+                    <li>Make payment.</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">How to file a claim?</button>
+            <div class="faq-answer">
+                <ol>
+                    <li>Open Claims.</li>
+                    <li>Click File a New Claim.</li>
+                    <li>Choose policy.</li>
+                    <li>Upload documents.</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">How to track claim status?</button>
+            <div class="faq-answer">
+                <ol>
+                    <li>Go to Claims.</li>
+                    <li>Select your claim.</li>
+                    <li>View status updates.</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">How to update profile?</button>
+            <div class="faq-answer">
+                <ol>
+                    <li>Open My Profile.</li>
+                    <li>Click Edit Profile.</li>
+                    <li>Update fields.</li>
+                    <li>Save changes.</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">How to contact support?</button>
+            <div class="faq-answer">
+                <ul>
+                    <li>Call: 1800-123-456</li>
+                    <li>Email: support@insurance.com</li>
+                    <li>Use Help Centre Chat</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">OTP not received – what to do?</button>
+            <div class="faq-answer">
+                <ul>
+                    <li>Check network connection.</li>
+                    <li>Wait 1–2 minutes.</li>
+                    <li>Click Resend OTP.</li>
+                </ul>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<script src="help.js"></script>
+
+</body>
+</html>

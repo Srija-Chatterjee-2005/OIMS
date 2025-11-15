@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>InsurEdge – Policy Management</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="policy_management.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="mini">IE</div>
+      <div>
+        <h2>INSUREDGE</h2>
+        <div class="small">Your Edge in Digital Insurance</div>
+      </div>
+    </div>
+
+    <div class="nav">
+      <button onclick="window.location.href='policies.html'">📜 Policies</button>
+      <button onclick="window.location.href='dashboard.html'">📊 Dashboard</button>
+      <button onclick="window.location.href='profile.html'">👤 My Profile</button>
+      <button class="active">🏦 Policy Management</button>
+      <button onclick="window.location.href='claims.html'">📂 Claims Management</button>
+      <button onclick="window.location.href='support.html'">🎫 Ticket-Based Customer Support</button>
+      <button onclick="window.location.href='payments.html'">💳 Payments</button>
+      <button onclick="window.location.href='settings.html'">⚙️ Settings</button>
+      <button onclick="window.location.href='help.html'">❓ Help</button>
+      <button onclick="window.location.href='faqs.html'">📘 FAQs</button>
+      <button onclick="window.location.href='notifications.html'">🔔 Notifications</button>
+      <button onclick="window.location.href='index.html'">🚪 Logout</button>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main>
+    <h1>🏦 Policy Management Area</h1>
+    <p class="small">Add, update, or remove your active policies below.</p>
+
+    <div class="card form-card">
+      <h3>Add New Policy</h3>
+      <input type="text" id="policyName" placeholder="Policy Name" />
+      <select id="policyType">
+        <option value="">Select Policy Type</option>
+        <option value="Life Insurance">Life Insurance</option>
+        <option value="Health Insurance">Health Insurance</option>
+        <option value="Motor/Vehicle Insurance">Motor/Vehicle Insurance</option>
+        <option value="Home Insurance">Home Insurance</option>
+        <option value="Travel Insurance">Travel Insurance</option>
+        <option value="Commercial/Business Insurance">Commercial/Business Insurance</option>
+        <option value="Agriculture Insurance">Agriculture Insurance</option>
+        <option value="Personal Accident Insurance">Personal Accident Insurance</option>
+      </select>
+      <input type="number" id="policyPremium" placeholder="Premium Amount (₹)" />
+      <select id="policyStatus">
+        <option value="Active">Active</option>
+        <option value="Pending">Pending</option>
+        <option value="Approved">Approved</option>
+        <option value="Denied">Denied</option>
+      </select>
+      <button onclick="addPolicy()">Add Policy</button>
+    </div>
+
+    <h3>Your Policies</h3>
+
+    <table id="policyTable">
+      <thead>
+        <tr>
+          <th>Policy Name</th>
+          <th>Type</th>
+          <th>Premium (₹)</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="policyList">
+        <!-- JS will insert rows here -->
+      </tbody>
+    </table>
+
+    <button class="back-btn" onclick="window.location.href='policies.html'">← Back to Policies</button>
+  </main>
+
+  <script src="policy_management.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FAQs — InsurEdge</title>
+
+  <!-- Main theme + page styles -->
+  <link rel="stylesheet" href="styles.css">   <!-- your main theme (provided earlier) -->
+  <link rel="stylesheet" href="faqs.css">
+</head>
+<body>
+  <!-- SIDEBAR (Option B: <li><a> items) -->
+  <div class="sidebar">
+    <div class="brand">
+      <div class="mini">IE</div>
+      <h2>InsurEdge<br><span class="small">Your Digital Insurance Hub</span></h2>
+    </div>
+
+    <ul class="menu">
+      <li><a href="policies.html">📜 Policies</a></li>
+      <li><a href="dashboard.html">📊 Dashboard</a></li>
+      <li><a href="profile.html">👤 My Profile</a></li>
+      <li><a href="policy_management.html">🏦 Policy Management</a></li>
+      <li><a href="claims.html">📂 Claims Management</a></li>
+      <li><a href="support.html">🎫 Ticket-Based Customer Support</a></li>
+      <li><a href="payments.html">💳 Payments</a></li>
+      <li><a href="settings.html">⚙️ Settings</a></li>
+      <li><a href="help.html">❓ Help</a></li>
+      <li><a href="faqs.html">📘 FAQs</a></li>
+      <li><a href="notifications.html">🔔 Notifications</a></li>
+    </ul>
+
+    <button class="logout" onclick="location.href='index.html'">Logout</button>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <h1>Frequently Asked Questions</h1>
+    <p class="small">Quick answers to common questions — tap a question to reveal a one-line response.</p>
+
+    <!-- Controls: Search + Category Filters -->
+    <div class="controls">
+      <input id="faqSearch" type="search" placeholder="Search FAQs..." />
+
+      <div class="filters">
+        <button class="chip" data-filter="all">All</button>
+        <button class="chip" data-filter="general">General</button>
+        <button class="chip" data-filter="policy">Policy</button>
+        <button class="chip" data-filter="claim">Claim</button>
+        <button class="chip" data-filter="payment">Payment</button>
+        <button class="chip" data-filter="account">Account</button>
+        <button class="chip" data-filter="documents">Documents</button>
+      </div>
+    </div>
+
+    <!-- FAQ Container -->
+    <section class="faq-container" id="faqContainer">
+
+      <!-- GENERAL -->
+      <div class="faq-item" data-category="general">
+        <button class="faq-question">
+          <span>What is InsurEdge?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">InsurEdge is a digital platform to manage all your insurance needs in one place.</div>
+      </div>
+
+      <div class="faq-item" data-category="general">
+        <button class="faq-question">
+          <span>Is InsurEdge free to use?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Yes — creating an account and using basic features is free.</div>
+      </div>
+
+      <div class="faq-item" data-category="account">
+        <button class="faq-question">
+          <span>Can I update my personal details later?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Yes — you can edit your personal details anytime from the Profile page.</div>
+      </div>
+
+      <!-- POLICY -->
+      <div class="faq-item" data-category="policy">
+        <button class="faq-question">
+          <span>How do I purchase a new policy?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Go to "Buy Policy" or "Add New Policy" and follow the on-screen steps.</div>
+      </div>
+
+      <div class="faq-item" data-category="policy">
+        <button class="faq-question">
+          <span>Can I buy multiple policies?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Yes — you can purchase and manage multiple policies at the same time.</div>
+      </div>
+
+      <div class="faq-item" data-category="policy">
+        <button class="faq-question">
+          <span>Can I renew my expired policy?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Most policies support renewal; late fees may apply — check the policy details.</div>
+      </div>
+
+      <div class="faq-item" data-category="policy">
+        <button class="faq-question">
+          <span>Do I get reminders for premium due dates?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Yes — reminders are sent before your premium due dates.</div>
+      </div>
+
+      <div class="faq-item" data-category="policy">
+        <button class="faq-question">
+          <span>Can I download my policy documents?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Yes — policy documents are available to download from "My Policies".</div>
+      </div>
+
+      <!-- CLAIM -->
+      <div class="faq-item" data-category="claim">
+        <button class="faq-question">
+          <span>How long does claim approval take?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Claims typically take 3–7 working days for approval, depending on verification.</div>
+      </div>
+
+      <div class="faq-item" data-category="claim">
+        <button class="faq-question">
+          <span>How do I file a claim?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Open "Claims", click "File New Claim", choose a policy, upload documents, and submit.</div>
+      </div>
+
+      <div class="faq-item" data-category="claim">
+        <button class="faq-question">
+          <span>Can I track my claim status?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Yes — track real-time updates under the Claims section.</div>
+      </div>
+
+      <div class="faq-item" data-category="claim">
+        <button class="faq-question">
+          <span>What documents are required for filing a claim?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Typically ID proof, policy number, and claim-specific documents (e.g., bills, FIR).</div>
+      </div>
+
+      <!-- PAYMENT -->
+      <div class="faq-item" data-category="payment">
+        <button class="faq-question">
+          <span>What payment methods are supported?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">We support UPI, debit/credit cards, net banking, and popular wallets.</div>
+      </div>
+
+      <div class="faq-item" data-category="payment">
+        <button class="faq-question">
+          <span>Is online payment safe?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Yes — payments are encrypted and routed through secure payment gateways.</div>
+      </div>
+
+      <div class="faq-item" data-category="payment">
+        <button class="faq-question">
+          <span>Can I save my payment methods?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Yes — you can save cards/wallets for faster checkout (optional).</div>
+      </div>
+
+      <div class="faq-item" data-category="payment">
+        <button class="faq-question">
+          <span>What if my payment fails?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Retry the payment or contact support with the transaction ID for help.</div>
+      </div>
+
+      <!-- DOCUMENTS -->
+      <div class="faq-item" data-category="documents">
+        <button class="faq-question">
+          <span>What documents are needed for policy purchase?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Basic ID proof, address proof, and income proof if required by the policy.</div>
+      </div>
+
+      <div class="faq-item" data-category="documents">
+        <button class="faq-question">
+          <span>Can I upload documents later?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Yes — you can upload or update documents anytime from your profile or policy page.</div>
+      </div>
+
+      <div class="faq-item" data-category="documents">
+        <button class="faq-question">
+          <span>Are scanned copies accepted?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Yes — clear scanned or photo copies are accepted.</div>
+      </div>
+
+      <!-- ACCOUNT -->
+      <div class="faq-item" data-category="account">
+        <button class="faq-question">
+          <span>I forgot my password. What should I do?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Use "Forgot Password" to reset via your registered email or phone.</div>
+      </div>
+
+      <div class="faq-item" data-category="account">
+        <button class="faq-question">
+          <span>How do I contact support?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Contact us via Help Centre chat, the support email, or the support phone number.</div>
+      </div>
+
+      <div class="faq-item" data-category="account">
+        <button class="faq-question">
+          <span>Can I delete my account?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Yes — submit an account-deletion request from Settings; certain policies may require clearance first.</div>
+      </div>
+
+      <div class="faq-item" data-category="general">
+        <button class="faq-question">
+          <span>Is my data safe?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-answer">Yes — your data is protected using industry-standard encryption and secure storage practices.</div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="faqs.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>InsurEdge – Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="mini">IE</div>
+      <div>
+        <h2>INSUREDGE</h2>
+        <div class="small">Your Edge in Digital Insurance</div>
+      </div>
+    </div>
+
+    <div class="nav">
+      <button onclick="window.location.href='policies.html'">📜 Policies</button>
+      <button class="active">📊 Dashboard</button>
+      <button onclick="window.location.href='profile.html'">👤 My Profile</button>
+      <button onclick="window.location.href='policy_management.html'">🏦 Policy Management</button>
+      <button onclick="window.location.href='claims.html'">📂 Claims Management</button>
+      <button onclick="window.location.href='support.html'">🎫 Ticket-Based Customer Support</button>
+      <button onclick="window.location.href='payments.html'">💳 Payments</button>
+      <button onclick="window.location.href='settings.html'">⚙️ Settings</button>
+      <button onclick="window.location.href='help.html'">❓ Help</button>
+      <button onclick="window.location.href='faqs.html'">📘 FAQs</button>
+      <button onclick="window.location.href='notifications.html'">🔔 Notifications</button>
+      <button onclick="window.location.href='index.html'">🚪 Logout</button>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main>
+    <h1>📊 Dashboard Overview</h1>
+    <p class="small">Here’s a quick summary of your insurance activity.</p>
+
+
+    <div class="grid" id="dashboardGrid">
+      <div class="card clickable" id="myPoliciesCard">
+        <h3>📄 My Policies</h3>
+        <p>Total policies:</p>
+        <h2 id="totalPolicies">0</h2>
+      </div>
+
+      <div class="card clickable" id="activePoliciesCard">
+        <h3>✅ Active Policies</h3>
+        <h2 id="activePolicies">0</h2>
+      </div>
+
+      <div class="card clickable" id="addNewPolicyCard" data-open="addPolicy">
+        <h3>➕ Add New Policy</h3>
+        <p>Click to add a new policy.</p>
+      </div>
+
+      <div class="card clickable" id="renewPolicyCard">
+        <h3>🔁 Renew Policy</h3>
+        <p>View and renew expired policies.</p>
+      </div>
+
+      <div class="card clickable" id="pendingPolicyCard">
+        <h3>⏳ Pending Policy Applications</h3>
+        <h2 id="pendingPolicies">0</h2>
+      </div>
+
+      <div class="card clickable" id="approvedPolicyCard">
+        <h3>🟢 Approved Policy Applications</h3>
+        <h2 id="approvedPolicies">0</h2>
+      </div>
+
+      <div class="card clickable" id="deniedPolicyCard">
+        <h3>🔴 Denied Policy Applications</h3>
+        <h2 id="deniedPolicies">0</h2>
+      </div>
+    </div>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

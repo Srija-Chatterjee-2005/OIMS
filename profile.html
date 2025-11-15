@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>InsurEdge – My Profile</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    main{margin-left:260px;padding:36px;color:#eaf6f9;font-family:'Poppins',sans-serif;}
+    .profile-container{display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap;}
+    .profile-form{flex:1;min-width:300px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);
+      border-radius:14px;padding:20px;}
+    .profile-form label{display:block;margin-top:12px;font-weight:600;font-size:14px;}
+    .profile-form input, .profile-form select{
+      width:100%;margin-top:6px;padding:10px;border:none;border-radius:8px;
+      background:rgba(255,255,255,0.1);color:#eaf6f9;font-size:14px;
+    }
+    .profile-picture{width:200px;text-align:center;position:relative;}
+    .profile-picture img{
+      width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid #00b4d8;
+    }
+    .profile-picture input{display:none;}
+    .change-pic{
+      position:absolute;bottom:8px;left:50%;transform:translateX(-50%);
+      background:rgba(0,180,216,0.8);padding:6px 12px;border-radius:8px;
+      color:#04293a;font-weight:600;font-size:12px;cursor:pointer;display:none;
+    }
+    .profile-picture:hover .change-pic{display:block;}
+    .btn-row{margin-top:20px;display:flex;gap:14px;}
+    button{
+      background:linear-gradient(90deg,#00b4d8,#90e0ef);
+      border:none;padding:10px 18px;border-radius:10px;color:#04293a;font-weight:700;cursor:pointer;
+    }
+    button:hover{transform:scale(1.05);}
+    .back-btn{
+      display:inline-block;margin-bottom:20px;padding:8px 16px;
+      background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);
+      border-radius:8px;color:#eaf6f9;font-weight:600;cursor:pointer;transition:all .3s ease;
+    }
+    .back-btn:hover{background:#00b4d8;color:#04293a;}
+  </style>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="mini">IE</div>
+      <div>
+        <h2>INSUREDGE</h2>
+        <div class="small">Your Edge in Digital Insurance</div>
+      </div>
+    </div>
+
+    <div class="nav">
+      <button onclick="window.location.href='policies.html'">📜 Policies</button>
+      <button onclick="window.location.href='dashboard.html'">📊 Dashboard</button>
+      <button class="active">👤 My Profile</button>
+      <button onclick="window.location.href='policy_management.html'">🏦 Policy Management</button>
+      <button onclick="window.location.href='claims.html'">📂 Claims Management</button>
+      <button onclick="window.location.href='support.html'">🎫 Ticket-Based Customer Support</button>
+      <button onclick="window.location.href='payments.html'">💳 Payments</button>
+      <button onclick="window.location.href='settings.html'">⚙️ Settings</button>
+      <button onclick="window.location.href='help.html'">❓ Help</button>
+      <button onclick="window.location.href='faqs.html'">📘 FAQs</button>
+      <button onclick="window.location.href='notifications.html'">🔔 Notifications</button>
+    </div>
+
+    <button class="logout" onclick="window.location.href='index.html'">🚪 Logout</button>
+  </aside>
+
+  <main>
+    <!-- ✅ Back Button -->
+    <button class="back-btn" onclick="goBack()">← Back to Policies</button>
+
+    <h1>My Profile</h1>
+    <p style="color:rgba(234,246,249,0.7)">Manage and update your personal details below.</p>
+
+    <div class="profile-container">
+      <div class="profile-form">
+        <label>Full Name</label><input type="text" id="fullName">
+        <label>Date of Birth</label><input type="date" id="dob">
+        <label>Gender</label>
+        <select id="gender">
+          <option value="">Select Gender</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+        <label>Email</label><input type="email" id="email">
+        <label>Age</label><input type="number" id="age">
+        <label>Contact No.</label><input type="text" id="contact">
+        <label>Account No.</label><input type="text" id="account">
+        <label>Aadhar No.</label><input type="text" id="aadhar">
+        <div class="btn-row">
+          <button id="updateBtn">📝 Update Customer Details</button>
+          <button id="saveBtn">💾 Save</button>
+        </div>
+      </div>
+
+      <div class="profile-picture">
+        <img id="profilePic" src="https://via.placeholder.com/160x160.png?text=Profile" alt="Profile Picture">
+        <label for="picUpload" class="change-pic">Change Picture</label>
+        <input type="file" id="picUpload" accept="image/*">
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // Back button
+    function goBack(){
+      window.location.href='policies.html';
+    }
+
+    // Picture upload
+    document.getElementById('picUpload').addEventListener('change', e=>{
+      const file = e.target.files[0];
+      if(file){
+        const reader = new FileReader();
+        reader.onload = ev=>{
+          document.getElementById('profilePic').src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+
+    // Enable editing on update
+    document.getElementById('updateBtn').addEventListener('click', ()=>{
+      document.querySelectorAll('.profile-form input, .profile-form select').forEach(el=> el.disabled=false);
+      alert("You can now edit your details.");
+    });
+
+    // Save details
+    document.getElementById('saveBtn').addEventListener('click', ()=>{
+      const data = {
+        name: document.getElementById('fullName').value,
+        dob: document.getElementById('dob').value,
+        gender: document.getElementById('gender').value,
+        email: document.getElementById('email').value,
+        age: document.getElementById('age').value,
+        contact: document.getElementById('contact').value,
+        account: document.getElementById('account').value,
+        aadhar: document.getElementById('aadhar').value,
+      };
+      localStorage.setItem('userProfile', JSON.stringify(data));
+      alert("Profile saved successfully!");
+    });
+
+    // Auto-load saved details
+    window.addEventListener('load', ()=>{
+      const saved = localStorage.getItem('userProfile');
+      if(saved){
+        const d = JSON.parse(saved);
+        Object.keys(d).forEach(k=>{
+          if(document.getElementById(k)) document.getElementById(k).value = d[k];
+        });
+      }
+    });
+  </script>
+</body>
+</html>
